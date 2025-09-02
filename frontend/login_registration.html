@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <title>CargoSync - Advanced Cargo Handling Solutions</title>
+        <link rel="stylesheet" href="assets/css/registration.css">
+        </head>
+    <br>
+    <br>
+        <div class="cont">
+                <div class="form sign-in" >
+                <h2>Welcome</h2>
+                <label>
+                    <span>Email</span>
+                    <input type="email" />
+                </label>
+                <label>
+                    <span>Password</span>
+                    <input type="password" />
+                </label>
+                <p class="forgot-pass">Forgot password?</p>
+                <a href="file:///C:/Users/mayank/Desktop/frontend/index.html#" style="text-decoration: none;"><button type="button" class="submit">Sign In</button></a>
+             
+            </div>
+            <div class="sub-cont">
+                <div class="img">
+                    <div class="img__text m--up">
+                     
+                        <h3>Don't have an account? Please Sign up!<h3>
+                    </div>
+                    <div class="img__text m--in">
+                    
+                        <h3>If you already has an account, just sign in.<h3>
+                    </div>
+                    <div class="img__btn">
+                        <span class="m--up">Sign Up</span>
+                        <span class="m--in">Sign In</span>
+                    </div>
+                </div>
+                <div class="form sign-up">
+                    <h2>Create your Account</h2>
+                    <label>
+                        <span>Name</span>
+                        <input type="text" />
+                    </label>
+                    <label>
+                        <span>Email</span>
+                        <input type="email" />
+                    </label>
+                    <label>
+                        <span>Password</span>
+                        <input type="password" />
+                    </label>
+                    <button type="button" class="submit">Sign Up</button>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="hero-image" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;">
+            <img src="https://cdnb.artstation.com/p/assets/images/images/009/521/325/large/subin-kim-subin-kim-ship-bg.jpg?1519456746" 
+                 alt="Robotic cargo handler" 
+                 id="robotImage"
+                 style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <script>
+            document.querySelector('.img__btn').addEventListener('click', function() {
+                document.querySelector('.cont').classList.toggle('s--signup');
+            });
+        </script>
+</html>
